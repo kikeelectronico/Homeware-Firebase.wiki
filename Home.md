@@ -1,9 +1,8 @@
-# Deploy Homeware API and CMS
+Find instrucctions for deploy and work with Homeware.
 
-You can find different information about how to deploy Homeware here: https://github.com/kikeelectronico/Homeware/tree/master/API
+* [Deploy Homeware for fisrt time](https://github.com/kikeelectronico/Homeware/tree/master/API)
+* [Install a new release](/Install-a-new-release)
 
-
-
-# ESP8266 library
+# ESP8266 library -  Other repository
 
 There is a library for Arduino IDE in this repository: https://github.com/kikeelectronico/Homeware-for-ESP8266
