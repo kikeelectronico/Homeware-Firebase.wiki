@@ -1,7 +1,8 @@
-Find instrucctions for deploy and work with Homeware.
+Deploy Homeware for fist time following the steps:
 
-* [Deploy Homeware for fisrt time](https://github.com/kikeelectronico/Homeware/tree/master/API)
-* [Install a new release](/kikeelectronico/Homeware/wiki/Install-a-new-release)
+
+1. [Deploying the API](/kikeelectronico/Homeware/wiki/Deploying-the-API)
+2. [Deploying the CMS Console](/kikeelectronico/Homeware/wiki/Deploy-the-CMS-Console)
 
 # ESP8266 library -  Other repository
 
