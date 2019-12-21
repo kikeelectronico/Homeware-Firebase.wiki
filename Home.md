@@ -1,6 +1,8 @@
-# Homeware API and CMS
+# Deploy Homeware API and CMS
 
-You can find different information about how to deploy and update Homeware here: https://github.com/kikeelectronico/Homeware/tree/master/API
+You can find different information about how to deploy Homeware here: https://github.com/kikeelectronico/Homeware/tree/master/API
+
+
 
 # ESP8266 library
 
