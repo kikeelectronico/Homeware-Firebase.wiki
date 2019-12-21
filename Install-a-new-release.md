@@ -1,5 +1,3 @@
-# How to upgrade my Homeware installation?
-
 If you have deployed Homeware in the past and you want to deploy a new versión you can do it with the following instructions:
 
 1. Make a security copy of your database.
