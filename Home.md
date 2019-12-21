@@ -1,7 +1,7 @@
 Find instrucctions for deploy and work with Homeware.
 
 * [Deploy Homeware for fisrt time](https://github.com/kikeelectronico/Homeware/tree/master/API)
-* [Install a new release](/Install-a-new-release)
+* [Install a new release](/kikeelectronico/Homeware/wiki/Install-a-new-release)
 
 # ESP8266 library -  Other repository
 
