@@ -173,13 +173,12 @@ Make sure that "us-central1" is your region, in case that it is not true change 
 
 5. Go to `Account Linking` in the left side menu.
 
-6. Select `No, I only want to allow account creation on my website` and clic `Next`.
-
+6. ~~Select `No, I only want to allow account creation on my website` and clic `Next`.~~
 <kbd>
 <img src="https://github.com/kikeelectronico/homeware/raw/master/images/B5C1.png"/>
 </kbd>
 
-7. Select `OAuth` and `Authorization Code`, clic `Next`.
+7. ~~Select `OAuth` and `Authorization Code`, clic `Next`.~~
 
 <kbd>
 <img src="https://github.com/kikeelectronico/homeware/raw/master/images/B5C2.png"/>
@@ -197,10 +196,10 @@ Make sure that "us-central1" is your region, in case that it is not true change 
 
 9. Enable `Google to transmit clientID and secret via HTTP basic auth header` in Configure your Client by clicking 'Next'.
 
-10. Write the following in testing instructions and click `Save`.
+10. ~~Write the following in testing instructions and~~ click `Save`.
 
 ```Markdown
-No authentication needed
+~~No authentication needed~~
 ```
 11. Go to the `Test` section in the top menu.
 
