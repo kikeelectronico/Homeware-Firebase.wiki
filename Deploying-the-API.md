@@ -102,15 +102,15 @@ firebase login
 firebase use --add
 ```
 
-4. Select your Project ID and follow the instructions.
+6. Select your Project ID and follow the instructions.
 
-5. Go to the `functions` directory and install the dependencies:
+7. Go to the `functions` directory and install the dependencies:
 
 ```Markdown
 npm install
 ```
 
-6. Create the following enviroment variables:
+8. Create the following environment variables:
 
 ```Markdown
 firebase functions:config:set system.api-key="[API_key]"
@@ -122,15 +122,15 @@ firebase functions:config:set system.api-uri="https://[region]-[id].cloudfunctio
 - [id] the project ID from Firebase (You get it in step 10 from Actions on Google Project).
 - [region] it is the functions region. Use _us-central1_, we bill correct it later.
 
-7. Go back to `API` directory and deploy the API:
+9. Go back to `API` directory and deploy the API:
 
 ```Markdown
 firebase deploy
 ```
-8. Go back to the Firebase console and go to the _Function_ section.
-9. Look for the _Region_ at the table. If it is not _us-central1_ you must repeat steps 6 and 7 using the correct region.
-10. Take note of the correct region, we will use it later. 
-11. Check the hosting URL. You will get something like `https://[id].firebaseapp.com` in the console. Go to this URL with your web browser and you will see a Hello message.
+10. Go back to the Firebase console and go to the _Function_ section.
+11 Look for the _Region_ at the table. If it is not _us-central1_ you must repeat steps 6 and 7 using the correct region.
+12. Take note of the correct region, we will use it later. 
+13. Check the hosting URL. You will get something like `https://[id].firebaseapp.com` in the console. Go to this URL with your web browser and you will see a Hello message.
 
 
 ## Real time database structure
