@@ -115,19 +115,22 @@ npm install
 ```Markdown
 firebase functions:config:set system.api-key="[API_key]"
 
-firebase functions:config:set system.api-uri="https://us-central1-[id].cloudfunctions.net"
+firebase functions:config:set system.api-uri="https://[region]-[id].cloudfunctions.net"
 
 ```
 - [API_key] is the Google Cloud API Key (You get it from Enable HomeGraph API).
 - [id] the project ID from Firebase (You get it in step 10 from Actions on Google Project).
+- [region] it is the functions region. Use _us-central1_, we bill correct it later.
 
 7. Go back to `API` directory and deploy the API:
 
 ```Markdown
 firebase deploy
 ```
-
-8. Check the hosting URL. You will get something like `https://[id].firebaseapp.com` in the console. Go to this URL with your web browser and you will see a Hello message.
+8. Go back to the Firebase console and go to the _Function_ section.
+9. Look for the _Region_ at the table. If it is not _us-central1_ you must repeat steps 6 and 7 using the correct region.
+10. Take note of the correct region, we will use it later. 
+11. Check the hosting URL. You will get something like `https://[id].firebaseapp.com` in the console. Go to this URL with your web browser and you will see a Hello message.
 
 
 ## Real time database structure
@@ -158,10 +161,10 @@ firebase deploy
 
 2. Select `Develop` from the top menu and then select `Actions` in the left side menu.
 
-3. Add the fullfillment URL using your project ID (You get it in step 10 from Actions on Google Project).
+3. Add the fullfillment URL using your project ID and the Firebase region.
 
 ```Markdown
-https://us-central1-[id].cloudfunctions.net/smarthome
+https://[region]-[id].cloudfunctions.net/smarthome
 ```
 
 Make sure that "us-central1" is your region, in case that it is not true change "us-central1" for the project region. You can see the region in Firebase console: Develop > functions, the correct URLs are in the middle collumn.
@@ -189,8 +192,8 @@ Make sure that "us-central1" is your region, in case that it is not true change 
 | --- | --- |
 | Client ID | 123 |
 | Client Secret | 456 |
-| Authorization URL | https://us-central1-[id].cloudfunctions.net/auth |
-| Token URL | https://us-central1-[id].cloudfunctions.net/token |
+| Authorization URL | https://[region]-[id].cloudfunctions.net/auth |
+| Token URL | https://[region]-[id].cloudfunctions.net/token |
 
 9. Enable `Google to transmit clientID and secret via HTTP basic auth header` in Configure your Client by clicking 'Next'.
 
